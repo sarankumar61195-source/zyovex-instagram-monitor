@@ -1,20 +1,20 @@
 {
   "success": false,
   "provider": "SCRAPFLY_PUBLIC_HTML",
-  "fetchedAt": "2026-12-01T22:44:27.421846Z",
+  "fetchedAt": "2026-12-02T17:53:39.710048Z",
   "items": [],
   "errors": [
     {
       "channelUrl": "https://www.instagram.com/abcnews/",
-      "error": "No public Reel data was present in the Instagram profile HTML"
+      "error": "Rate limited (HTTP 429). Wait before the next run; do not retry repeatedly."
     },
     {
       "channelUrl": "https://www.instagram.com/insideedition/",
-      "error": "No public Reel data was present in the Instagram profile HTML"
+      "error": "Rate limited (HTTP 429). Wait before the next run; do not retry repeatedly."
     },
     {
       "channelUrl": "https://www.instagram.com/cnn/",
-      "error": "No public Reel data was present in the Instagram profile HTML"
+      "error": "Rate limited (HTTP 429). Wait before the next run; do not retry repeatedly."
     }
   ],
   "note": "Public HTML only; Instagram may return incomplete data or block requests."
