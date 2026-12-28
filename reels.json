@@ -1,12 +1,12 @@
 {
   "success": false,
   "provider": "SCRAPFLY_PUBLIC_HTML",
-  "fetchedAt": "2026-12-28T06:02:15.604812Z",
+  "fetchedAt": "2026-12-28T16:49:43.233313Z",
   "items": [],
   "errors": [
     {
       "channelUrl": "https://www.instagram.com/abcnews/",
-      "error": "The read operation timed out"
+      "error": "No public Reel data was present in the Instagram profile HTML"
     },
     {
       "channelUrl": "https://www.instagram.com/insideedition/",
